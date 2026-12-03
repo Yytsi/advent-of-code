@@ -1,1 +1,1 @@
-p eval (a=`dd`.split).uniq.sort_by{a.count(_1)}[..2]*?* 
+p eval ((a=`dd`.split)&a).sort_by{a.count(_1)}[..2]*?*

@@ -1,1 +1,1 @@
-p`dd`.scan(/.+/).sum{|a|(1..).find{|l|l.times.all?{(a.chars[(_1..)%l]-[??]).uniq.size<2}}}
+p`dd`.scan(/.+/).sum{|a|(1..).find{|l|l.times.all?{!(a.chars[(_1..)%l]-[??]).uniq[1]}}}
